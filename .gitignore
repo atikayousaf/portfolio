@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.log
+.env*
+
+# Original photos stay on this computer (they show other people)
+src/images/

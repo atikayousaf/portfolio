@@ -1,0 +1,26 @@
+/* Keeps tilted, full-bleed elements from causing sideways scroll. */
+.main {
+  min-height: 100svh;
+  overflow-x: clip;
+}
+
+/* Sits under the navbar and progress bar. */
+.curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(150deg, var(--accent-deep), var(--ink));
+  color: var(--glow);
+  pointer-events: none;
+}
+
+.progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 120;
+  height: 3px;
+  background: var(--accent);
+  transform-origin: left;
+}

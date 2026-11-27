@@ -1,0 +1,20 @@
+.tilt {
+  position: relative;
+}
+
+.glare {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  background: radial-gradient(240px circle at var(--x, 50%) var(--y, 50%), rgb(167 139 250 / 28%), transparent 70%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+@media (hover: hover) {
+  .tilt:hover > .glare {
+    opacity: 1;
+  }
+}

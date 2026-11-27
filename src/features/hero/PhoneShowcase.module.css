@@ -1,0 +1,189 @@
+.stage {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 400px);
+  display: grid;
+  place-items: center;
+  perspective: 1100px;
+}
+
+.phone {
+  width: min(78%, 300px);
+  aspect-ratio: 9 / 18.5;
+  padding: 10px;
+  border-radius: 48px;
+  background: var(--ink);
+  box-shadow: 0 50px 90px -40px rgb(35 25 66 / 60%);
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 39px;
+  background: #fff;
+}
+
+.appBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 16px 12px;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.25;
+}
+
+.appBar b,
+.appBar small {
+  display: block;
+  font-size: 0.8rem;
+}
+
+.appBar small {
+  color: var(--ink-soft);
+  font-size: 0.68rem;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: linear-gradient(135deg, var(--accent), var(--blush));
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+.viewport {
+  flex: 1;
+  overflow: hidden;
+}
+
+.feed {
+  animation: scroll 24s linear infinite;
+}
+
+.post {
+  padding: 12px 12px 4px;
+}
+
+.art {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  aspect-ratio: 1;
+  overflow: hidden;
+  padding: 18px;
+  border-radius: 18px;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.art::after {
+  content: '';
+  position: absolute;
+  top: -18%;
+  right: -18%;
+  width: 62%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.art small {
+  position: relative;
+  z-index: 1;
+  font-weight: 800;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.art p {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 650;
+  line-height: 1.05;
+}
+
+.postActions {
+  display: flex;
+  gap: 12px;
+  padding: 10px 4px;
+}
+
+.save {
+  margin-left: auto;
+}
+
+.chip {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px 8px 8px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+  animation: float 6s ease-in-out infinite;
+}
+
+.chip span {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.chipOne {
+  top: 16%;
+  left: -4%;
+}
+
+.chipOne span {
+  background: var(--accent);
+}
+
+.chipTwo {
+  top: 46%;
+  right: -4%;
+  animation-delay: -2s;
+}
+
+.chipTwo span {
+  background: var(--blush);
+}
+
+.chipThree {
+  bottom: 9%;
+  left: 0;
+  animation-delay: -4s;
+}
+
+.chipThree span {
+  background: var(--glow);
+}
+
+/* The feed holds two identical halves, so -50% loops seamlessly. */
+@keyframes scroll {
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-14px);
+  }
+}

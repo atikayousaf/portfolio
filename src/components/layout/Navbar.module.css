@@ -1,0 +1,91 @@
+.header {
+  position: fixed;
+  inset: 14px 0 auto 0;
+  z-index: 100;
+  padding-inline: var(--gutter);
+}
+
+.bar,
+.sheet {
+  max-width: var(--container);
+  margin-inline: auto;
+  background: rgb(249 247 255 / 82%);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 8px 8px 26px;
+  border-radius: 999px;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-style: italic;
+  font-weight: 700;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.links {
+  display: flex;
+  gap: clamp(20px, 2.6vw, 36px);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.links a {
+  background: linear-gradient(var(--accent), var(--accent)) left bottom / 0 2px no-repeat;
+  padding-block: 4px;
+  transition: background-size 0.35s var(--ease);
+}
+
+.links a:hover {
+  background-size: 100% 2px;
+}
+
+.toggle {
+  display: none;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.sheet {
+  display: none;
+  margin-top: 10px;
+  padding: 12px 26px;
+  border-radius: var(--radius);
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.sheet a {
+  display: block;
+  padding-block: 12px;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+}
+
+@media (max-width: 960px) {
+  .links,
+  .cta {
+    display: none;
+  }
+
+  .toggle {
+    display: grid;
+  }
+
+  .sheet {
+    display: block;
+  }
+}

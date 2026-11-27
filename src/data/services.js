@@ -1,0 +1,52 @@
+export const services = [
+  {
+    id: 'strategy',
+    icon: 'compass',
+    title: 'Social strategy',
+    summary: 'A plan built around your audience and business goals, not around trends alone.',
+    deliverables: ['Audience & competitor audit', 'Content pillars', 'Channel roadmap'],
+  },
+  {
+    id: 'content',
+    icon: 'spark',
+    title: 'Content creation',
+    summary: 'Scroll-stopping posts, carousels and short video with a voice that sounds like you.',
+    deliverables: ['Reels & TikTok scripts', 'Carousel design', 'Captions & hooks'],
+  },
+  {
+    id: 'management',
+    icon: 'chat',
+    title: 'Management & community',
+    summary: 'Consistent publishing and real replies, with a calendar you see before anything goes live.',
+    deliverables: ['Monthly content calendar', 'Scheduling & publishing', 'Comment & DM handling'],
+  },
+  {
+    id: 'ads',
+    icon: 'target',
+    title: 'Paid campaigns',
+    summary: 'Focused Meta and TikTok campaigns that test creative and scale what works.',
+    deliverables: ['Audience targeting', 'Creative A/B tests', 'Budget optimisation'],
+  },
+  {
+    id: 'events',
+    icon: 'calendar',
+    title: 'Events & employer brand',
+    summary: 'Company moments planned end to end and turned into stories worth sharing.',
+    deliverables: ['Event coordination', 'Behind-the-scenes content', 'Culture storytelling'],
+  },
+  {
+    id: 'analytics',
+    icon: 'chart',
+    title: 'Reporting & insight',
+    summary: 'Plain-language reports that say what happened, why, and what to do next.',
+    deliverables: ['KPI dashboard', 'Monthly review', 'Next-step experiments'],
+  },
+  {
+    id: 'healthcare',
+    icon: 'medical',
+    featured: true,
+    title: 'Healthcare & clinic marketing',
+    summary: 'Calm, clear content for clinics, doctors and wellness brands that builds patient trust without over-promising.',
+    deliverables: ['Patient education posts', 'Doctor-led short video', 'Privacy & consent checks'],
+  },
+];

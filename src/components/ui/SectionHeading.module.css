@@ -1,0 +1,45 @@
+.heading {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: end;
+  gap: 24px 64px;
+  margin-bottom: clamp(40px, 6vw, 64px);
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.title {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+}
+
+.title em {
+  font-weight: 420;
+}
+
+.lead {
+  max-width: 44ch;
+  opacity: 0.8;
+}
+
+@media (max-width: 820px) {
+  .heading {
+    grid-template-columns: 1fr;
+  }
+}

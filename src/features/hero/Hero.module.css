@@ -1,0 +1,102 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: min(100svh, 960px);
+  padding-block: 130px 90px;
+}
+
+/* Soft colour washes behind the headline. */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(38% 45% at 82% 35%, rgb(221 204 255 / 65%), transparent 70%),
+    radial-gradient(30% 35% at 62% 82%, rgb(243 198 241 / 50%), transparent 70%),
+    radial-gradient(30% 35% at 5% 8%, rgb(167 139 250 / 20%), transparent 70%);
+}
+
+.cross {
+  position: absolute;
+  z-index: -1;
+  color: var(--accent);
+  pointer-events: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 26px;
+  padding: 7px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 55%);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.pulse {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--pulse);
+  animation: pulse 2s infinite;
+}
+
+.title {
+  font-size: clamp(2.8rem, 6.6vw, 5.6rem);
+  line-height: 1;
+}
+
+.title em {
+  color: var(--accent-deep);
+  font-weight: 420;
+}
+
+.intro {
+  max-width: 54ch;
+  margin-top: 28px;
+  color: var(--ink-soft);
+}
+
+.intro strong {
+  color: var(--ink);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 36px;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgb(255 122 168 / 55%);
+  }
+  100% {
+    box-shadow: 0 0 0 10px rgb(255 122 168 / 0%);
+  }
+}
+
+@media (max-width: 920px) {
+  /* The headline spans the full width here, so the crosses would sit on top of it. */
+  .cross {
+    display: none;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 72px;
+  }
+}

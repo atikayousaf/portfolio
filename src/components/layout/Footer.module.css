@@ -1,0 +1,38 @@
+.footer {
+  overflow: hidden;
+  padding-block: 56px 32px;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 12.2vw, 9.5rem);
+  font-style: italic;
+  line-height: 1.1;
+  text-align: center;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1px rgb(249 247 255 / 45%);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid rgb(249 247 255 / 18%);
+  font-size: 0.9rem;
+}
+
+.row ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.row a:hover {
+  color: var(--glow);
+}

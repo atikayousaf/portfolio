@@ -1,0 +1,17 @@
+.heartbeat {
+  padding-top: 40px;
+}
+
+.heartbeat svg {
+  width: 100%;
+  height: 80px;
+  overflow: visible;
+}
+
+.heartbeat path {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

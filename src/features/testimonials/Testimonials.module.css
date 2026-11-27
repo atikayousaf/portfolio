@@ -1,0 +1,117 @@
+.section {
+  background: var(--paper-deep);
+}
+
+.carousel {
+  max-width: 860px;
+  margin-inline: auto;
+}
+
+.stage {
+  display: grid;
+  min-height: 320px;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 28px;
+  padding: clamp(28px, 6vw, 64px);
+  border: 1px solid var(--line);
+  border-top: 6px solid var(--accent);
+  border-radius: var(--radius-lg);
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.mark {
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: 5rem;
+  line-height: 0.6;
+}
+
+.card blockquote {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.8vw, 2rem);
+  line-height: 1.4;
+}
+
+.card figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+
+.card figcaption span {
+  color: var(--ink-soft);
+}
+
+.card figcaption em {
+  margin-left: auto;
+  padding: 2px 12px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.7rem;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.controls > button {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.controls > button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.dots {
+  display: flex;
+}
+
+/* 24px hit area around a small visible dot. */
+.dots button {
+  display: grid;
+  place-items: center;
+  min-width: 24px;
+  height: 24px;
+}
+
+.dots button::before {
+  content: '';
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: rgb(35 25 66 / 25%);
+  transition: width 0.35s var(--ease), background-color 0.25s;
+}
+
+.dots button[aria-current='true']::before {
+  width: 24px;
+  background: var(--accent-deep);
+}
+
+.dots button[aria-current='true'] {
+  min-width: 32px;
+}

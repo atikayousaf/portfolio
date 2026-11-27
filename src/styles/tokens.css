@@ -1,0 +1,27 @@
+:root {
+  /* Lavender palette: deep plum ink, lavender accent, soft lilac and blush. */
+  --paper: #f9f7ff;
+  --paper-deep: #efeafc;
+  --ink: #231942;
+  --ink-soft: #5b5278;
+  --accent: #a78bfa;
+  --accent-deep: #6d3fd1;
+  --primary: #5b4bd6;
+  --glow: #e0d4ff;
+  --blush: #f3c6f1;
+  --pulse: #ff7aa8;
+  --line: rgb(35 25 66 / 14%);
+
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-body: 'Manrope Variable', system-ui, sans-serif;
+
+  --radius-sm: 12px;
+  --radius: 24px;
+  --radius-lg: 36px;
+  --shadow: 0 24px 60px -28px rgb(35 25 66 / 38%);
+
+  --container: 1180px;
+  --gutter: clamp(20px, 5vw, 48px);
+  --section-space: clamp(80px, 11vw, 140px);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

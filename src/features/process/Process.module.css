@@ -1,0 +1,79 @@
+.section {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.timeline {
+  position: relative;
+}
+
+.timeline::before,
+.line {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 25px;
+  width: 2px;
+  background: rgb(249 247 255 / 16%);
+}
+
+.line {
+  background: var(--glow);
+  transform-origin: top;
+}
+
+.step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 52px 1fr 1.1fr;
+  align-items: start;
+  gap: 16px 36px;
+  padding-block: 36px;
+  border-bottom: 1px solid rgb(249 247 255 / 14%);
+}
+
+.step:last-child {
+  border-bottom: 0;
+}
+
+.step > p {
+  opacity: 0.78;
+}
+
+.step h3 {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+}
+
+.number {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 2px solid var(--glow);
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--glow);
+  font-weight: 800;
+}
+
+.timing {
+  margin-top: 6px;
+  color: var(--blush);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 720px) {
+  .step {
+    grid-template-columns: 52px 1fr;
+    column-gap: 22px;
+  }
+
+  .step > p {
+    grid-column: 2;
+  }
+}

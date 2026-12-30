@@ -4,10 +4,14 @@ import SectionHeading from '@/components/ui/SectionHeading';
 import { profile } from '@/data/profile';
 import styles from './About.module.css';
 
+// Core competencies, as listed on the résumé.
 const principles = [
-  'Strategic storytelling',
-  'Organic growth',
-  'Consistency over shortcuts',
+  'Marketing strategy',
+  'Meta Ads',
+  'Brand management',
+  'Social media',
+  'Content marketing',
+  'Research & analytics',
   'Team leadership',
 ];
 

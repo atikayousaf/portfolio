@@ -77,7 +77,7 @@ section[id] {
 
 ::selection {
   background: var(--accent);
-  color: var(--ink);
+  color: var(--night);
 }
 
 .container {

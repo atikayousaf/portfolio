@@ -1,5 +1,6 @@
 .section {
   background: var(--accent);
+  color: var(--night);
 }
 
 .header {
@@ -34,6 +35,7 @@
   padding: 28px;
   border-radius: var(--radius);
   background: var(--paper);
+  color: var(--ink);
   font-weight: 700;
 }
 

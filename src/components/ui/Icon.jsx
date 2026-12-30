@@ -29,6 +29,19 @@ const paths = {
   medical: <path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3Z" />,
   pause: <path d="M9 5v14m6-14v14" />,
   play: <path d="m8 5 11 7-11 7V5Z" />,
+  user: (
+    <>
+      <circle cx="12" cy="8" r="4" />
+      <path d="M4 21c.8-4.2 4-6.500 8-6.500s7.200 2.300 8 6.500" />
+    </>
+  ),
+  sun: (
+    <>
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19" />
+    </>
+  ),
+  moon: <path d="M20 14.5A8.5 8.5 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z" />,
   menu: <path d="M4 8h16M4 16h16" />,
   close: <path d="m6 6 12 12M18 6 6 18" />,
 };

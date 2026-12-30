@@ -6,6 +6,18 @@
  */
 export const clients = [
   {
+    // Sources: Instagram bio and preesoft.com
+    id: 'preesoft',
+    name: 'Preesoft Pvt Ltd',
+    monogram: 'PS',
+    sector: 'Software & AI',
+    summary: 'Software engineering company building SaaS, AI and cloud solutions for startups and enterprises.',
+    services: ['Custom software', 'AI & machine learning', 'Cloud & DevOps'],
+    location: 'Johar Town, Lahore',
+    instagram: 'https://www.instagram.com/pree_soft/',
+    website: 'https://preesoft.com/',
+  },
+  {
     // Sources: Instagram bio and nrorthomed.pk
     id: 'nr-orthomed',
     name: 'NR Medical & Orthopedic Center',
@@ -20,6 +32,18 @@ export const clients = [
     website: 'https://nrorthomed.pk/',
   },
   {
+    // Source: Instagram bio
+    id: 'preedecor',
+    name: 'Preedecor',
+    monogram: 'PD',
+    sector: 'Events & decor',
+    summary: 'Event specialists for birthdays, weddings and corporate occasions, with catering and food.',
+    services: ['Weddings', 'Birthdays', 'Corporate events'],
+    location: 'Johar Town, Lahore',
+    instagram: 'https://www.instagram.com/preedecor/',
+    website: 'https://preedecor.com/',
+  },
+  {
     // Sources: Instagram profile and Marham directory listing (area)
     id: 'hope-and-heal',
     name: 'Hope & Heal Rehabilitation',
@@ -30,30 +54,6 @@ export const clients = [
     services: ['Addiction treatment', 'Psychiatric care', 'Rehabilitation'],
     location: 'Johar Town, Lahore',
     instagram: 'https://www.instagram.com/hopehealrehabilitationcenter/',
-    website: '',
-  },
-  {
-    // Sources: Instagram bio and preesoft.com
-    id: 'preesoft',
-    name: 'Preesoft Pvt Ltd',
-    monogram: 'PS',
-    sector: 'Software & AI',
-    summary: 'Software engineering company building SaaS, AI and cloud solutions for startups and enterprises.',
-    services: ['Custom software', 'AI & machine learning', 'Cloud & DevOps'],
-    location: 'Johar Town, Lahore',
-    instagram: 'https://www.instagram.com/pree_soft/',
-    website: 'https://preesoft.com/',
-  },
-  {
-    // Source: Instagram bio
-    id: 'preedecor',
-    name: 'Preedecor',
-    monogram: 'PD',
-    sector: 'Events & decor',
-    summary: 'Event specialists for birthdays, weddings and corporate occasions, with catering and food.',
-    services: ['Weddings', 'Birthdays', 'Corporate events'],
-    location: '',
-    instagram: 'https://www.instagram.com/preedecor/',
     website: '',
   },
 ];

@@ -42,7 +42,7 @@ export default function Hero() {
         <motion.div variants={container} initial="hidden" animate="show">
           <motion.p variants={item} className={styles.badge}>
             <span className={styles.pulse} />
-            {profile.role} · {profile.location}
+            {profile.headline} · {profile.location}
           </motion.p>
           <motion.h1 variants={item} className={styles.title}>
             Stories that make people <em>stop scrolling.</em>

@@ -10,6 +10,13 @@
   font-weight: 700;
 }
 
+.summary {
+  max-width: 58ch;
+  margin-top: 24px;
+  color: var(--ink-soft);
+  font-size: 1.2rem;
+}
+
 .header h1 {
   max-width: 18ch;
   font-size: clamp(2.4rem, 6vw, 4.6rem);
@@ -30,11 +37,6 @@
 .cover > div {
   aspect-ratio: 16 / 9;
   border-radius: var(--radius-lg);
-}
-
-.cover > div > div {
-  width: min(52%, 340px);
-  max-height: 88%;
 }
 
 .facts {
@@ -101,57 +103,71 @@
   font-weight: 800;
 }
 
-.posts {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-  gap: 16px;
-}
-
-.posts li {
+.deliverables {
   display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 32px;
-  aspect-ratio: 4 / 5;
-  padding: 22px;
+  flex-wrap: wrap;
+  align-content: start;
+  gap: 10px;
+}
+
+.deliverables li {
+  padding: 9px 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  font-weight: 700;
+}
+
+.visit {
+  margin-top: 28px;
+}
+
+.gallery {
+  padding-top: 56px;
+}
+
+.gallery h2 {
+  margin-bottom: 28px;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.gallery > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 24px;
+}
+
+.portrait > div {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: var(--bg);
-  color: var(--fg);
-  transition: transform 0.4s var(--ease);
+  box-shadow: var(--shadow);
 }
 
-.posts li:hover {
-  transform: translateY(-8px) rotate(-2deg);
+.gallery figcaption {
+  margin-top: 12px;
+  font-weight: 700;
 }
 
-.posts span {
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.posts p {
-  font-family: var(--font-display);
-  font-size: 1.65rem;
-  font-weight: 650;
-  line-height: 1.1;
-}
-
-.goals {
+.results {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
   gap: 16px;
 }
 
-.goals li {
+.results li {
   padding: 24px;
   border-radius: var(--radius);
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--night);
+  color: var(--on-night);
 }
 
-.goals b {
+.results b {
   display: block;
   color: var(--glow);
   font-family: var(--font-display);

@@ -37,16 +37,16 @@
 
 .primary .icon {
   background: var(--accent);
-  color: var(--ink);
+  color: var(--night);
 }
 
 .accent {
   background: var(--glow);
-  color: var(--ink);
+  color: var(--night);
 }
 
 .accent .icon {
-  background: var(--ink);
+  background: var(--night);
   color: var(--glow);
 }
 

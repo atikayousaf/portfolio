@@ -40,10 +40,14 @@ export function useContactForm() {
       return;
     }
 
+    // Start both inside the click: browsers block a new tab opened after an `await`.
+    const copying = navigator.clipboard?.writeText(`${enquiry.subject}\n\n${enquiry.body}`);
+    window.open(profile.linkedin, '_blank', 'noopener');
+
     try {
-      await navigator.clipboard.writeText(`${enquiry.subject}\n\n${enquiry.body}`);
-      setStatus('Message copied, but not sent yet. Paste it into the LinkedIn chat that opens.');
-      window.open(profile.linkedin, '_blank', 'noopener');
+      if (!copying) throw new Error('Clipboard unavailable');
+      await copying;
+      setStatus('Message copied, but not sent yet. Paste it into a LinkedIn message.');
     } catch {
       setStatus('Copying was blocked. Please copy your message and send it through LinkedIn.');
     }

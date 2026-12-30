@@ -3,11 +3,16 @@ import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import Button from '@/components/ui/Button';
 import Icon from '@/components/ui/Icon';
+import ThemeToggle from '@/components/ui/ThemeToggle';
 import { navLinks } from '@/data/navigation';
 import { profile } from '@/data/profile';
+import { useActiveSection } from '@/hooks/useActiveSection';
 import styles from './Navbar.module.css';
 
+const sectionIds = navLinks.map((link) => link.id);
+
 export default function Navbar() {
+  const active = useActiveSection(sectionIds);
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
 
@@ -20,7 +25,11 @@ export default function Navbar() {
 
   const links = navLinks.map((link) => (
     <li key={link.id}>
-      <Link to={`/#${link.id}`} onClick={close}>
+      <Link
+        to={`/#${link.id}`}
+        aria-current={link.id === active ? 'location' : undefined}
+        onClick={close}
+      >
         {link.label}
       </Link>
     </li>
@@ -36,20 +45,24 @@ export default function Navbar() {
 
         <ul className={styles.links}>{links}</ul>
 
-        <div className={styles.cta}>
-          <Button to="/#contact">Let’s talk</Button>
-        </div>
+        <div className={styles.actions}>
+          <ThemeToggle />
 
-        <button
-          type="button"
-          className={styles.toggle}
-          aria-expanded={open}
-          aria-controls="mobile-menu"
-          aria-label={open ? 'Close menu' : 'Open menu'}
-          onClick={() => setOpen((value) => !value)}
-        >
-          <Icon name={open ? 'close' : 'menu'} />
-        </button>
+          <div className={styles.cta}>
+            <Button to="/#contact">Let’s talk</Button>
+          </div>
+
+          <button
+            type="button"
+            className={styles.toggle}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label={open ? 'Close menu' : 'Open menu'}
+            onClick={() => setOpen((value) => !value)}
+          >
+            <Icon name={open ? 'close' : 'menu'} />
+          </button>
+        </div>
       </nav>
 
       <AnimatePresence>

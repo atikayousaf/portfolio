@@ -1,18 +1,20 @@
 /**
  * Personal details — the first file to edit.
- * Facts come from Atika's public LinkedIn page (read November 2026); the wording
- * is draft copy for approval. Empty values are hidden on the site.
+ * Facts come from Atika's résumé and public LinkedIn page; the wording is draft
+ * copy for approval. Empty values are hidden on the site.
  */
 export const profile = {
   name: 'Atika Yousaf',
   firstName: 'Atika',
-  role: 'Social Media Manager',
+  role: 'Marketing Manager', // short form, for tight spaces
+  headline: 'Marketing Manager | Digital Marketing & Brand Strategy',
   company: 'Preesoft Pvt Ltd',
   location: 'Lahore, Pakistan',
   linkedin: 'https://www.linkedin.com/in/atika-yousaf-65896b21b/',
 
-  // TODO (confirm with client)
-  email: '', // e.g. 'hello@yourdomain.com' — enables the contact form's email button
+  email: 'atikayousaf123@gmail.com', // empty it to send enquiries through LinkedIn instead
+  phone: '0329 4641151',
+  phoneLink: '+923294641151', // international format, used when the number is tapped
   photo: '/atika.jpg', // 4:5 portrait in /public
   avatar: '/atika-avatar.jpg', // square face crop for the small profile circle
   socials: [
@@ -22,30 +24,30 @@ export const profile = {
   intro:
     'I turn brands into powerful digital identities through strategic storytelling, content people want to share, and organic growth built on a genuine audience.',
   about: [
-    'Real growth comes from authentic content, consistency and a genuine audience — not shortcuts or bought followers.',
-    'As Social Media Manager at Preesoft in Lahore, I build social strategies, create content, manage multiple brands, plan campaigns and coordinate with design, content and marketing teams.',
-    'I also lead the work that happens off the feed, from team celebrations to company events, because strong brands are built by people.',
+    'Real growth comes from authentic content, consistency and a genuine audience, not shortcuts or bought followers.',
+    'I am a results-driven Marketing Manager with 2+ years of experience in marketing strategy, digital marketing, social media management and brand development. My skills include Meta Ads, budget management, content planning and team leadership, with brands across software, healthcare and event management.',
+    'At Preesoft Pvt Ltd I oversee marketing for Preesoft, Ezelogs, PreeDecor, NR Orthopedic & Internal Medicine Center and Hope & Heal Rehabilitation Center. I lead the marketing and creative team, run social media on LinkedIn, Facebook, Instagram, TikTok and YouTube, manage CEO and leadership personal branding, and organise company events.',
   ],
 
   journey: [
     {
-      period: '2024 — Present',
-      title: 'Social Media Manager',
+      period: 'November 2024 — Present',
+      title: 'Marketing Manager',
       org: 'Preesoft Pvt Ltd',
       summary:
-        'Social strategy, content creation, multi-brand management and campaign planning. Team Lead for the Preesoft Ascend 2026 anniversary event.',
+        'Marketing strategy, digital marketing operations, brand development and creative team coordination. Builds monthly and quarterly plans, manages advertising budgets and Meta Ads campaigns, researches markets and competitors, builds PR connections and partnerships, and reports on KPIs.',
     },
     {
-      period: '2026',
+      period: 'Certification',
       title: 'Digital Marketing Certification',
-      org: 'CES, Lahore University of Management Sciences',
+      org: 'CES, Lahore University of Management Sciences (LUMS)',
       summary:
         '18 classes covering consumer behaviour, social strategy, content and influencer marketing, PR, campaign planning and analytics.',
     },
     {
       period: '2019 — 2023',
-      title: 'University studies',
-      org: 'University of Education',
+      title: 'BSc Information Technology',
+      org: 'University of Education, Lahore',
       summary: '',
     },
   ],

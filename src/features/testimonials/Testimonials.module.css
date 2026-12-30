@@ -22,7 +22,7 @@
   border: 1px solid var(--line);
   border-top: 6px solid var(--accent);
   border-radius: var(--radius-lg);
-  background: #fff;
+  background: var(--card);
   box-shadow: var(--shadow);
 }
 
@@ -48,19 +48,6 @@
 
 .card figcaption span {
   color: var(--ink-soft);
-}
-
-.card figcaption em {
-  margin-left: auto;
-  padding: 2px 12px;
-  border-radius: 999px;
-  background: var(--ink);
-  color: var(--paper);
-  font-size: 0.7rem;
-  font-style: normal;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .controls {
@@ -103,7 +90,7 @@
   width: 9px;
   height: 9px;
   border-radius: 999px;
-  background: rgb(35 25 66 / 25%);
+  background: var(--dot);
   transition: width 0.35s var(--ease), background-color 0.25s;
 }
 

@@ -24,6 +24,11 @@ export default function Contact() {
                   Message me on LinkedIn ↗
                 </a>
               </li>
+              {profile.phone && (
+                <li>
+                  <a href={`tel:${profile.phoneLink}`}>{profile.phone}</a>
+                </li>
+              )}
               {profile.location && <li>{profile.location}</li>}
             </ul>
           </Reveal>

@@ -22,6 +22,11 @@ export default function Footer() {
                 <Link to={`/#${link.id}`}>{link.label}</Link>
               </li>
             ))}
+            {profile.email && (
+              <li>
+                <a href={`mailto:${profile.email}`}>Email</a>
+              </li>
+            )}
             {socials.map((social) => (
               <li key={social.label}>
                 <a href={social.href} target="_blank" rel="noreferrer">

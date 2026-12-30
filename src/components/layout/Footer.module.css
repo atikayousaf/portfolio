@@ -1,8 +1,8 @@
 .footer {
   overflow: hidden;
   padding-block: 56px 32px;
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--night);
+  color: var(--on-night);
 }
 
 .wordmark {

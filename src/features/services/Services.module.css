@@ -18,7 +18,7 @@
   padding: 32px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: rgb(255 255 255 / 60%);
+  background: var(--card-glass);
   transition: box-shadow 0.4s var(--ease);
 }
 
@@ -27,7 +27,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: radial-gradient(260px circle at var(--x, 50%) var(--y, 0), rgb(221 204 255 / 55%), transparent 70%);
+  background: radial-gradient(260px circle at var(--x, 50%) var(--y, 0), var(--wash-one), transparent 70%);
   opacity: 0;
   transition: opacity 0.3s;
 }
@@ -55,7 +55,7 @@
   width: 54px;
   height: 54px;
   border-radius: 18px;
-  background: var(--ink);
+  background: var(--night);
   color: var(--glow);
   transition: transform 0.4s var(--ease);
 }
@@ -83,10 +83,10 @@
 
 .featured .card {
   border-color: var(--accent);
-  background: linear-gradient(120deg, #fff 40%, var(--glow));
+  background: linear-gradient(120deg, var(--card) 40%, var(--tint));
 }
 
 .featured .icon {
   background: var(--accent-deep);
-  color: #fff;
+  color: var(--paper);
 }

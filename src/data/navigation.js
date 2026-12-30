@@ -1,3 +1,5 @@
+import { testimonials } from './testimonials';
+
 /** `id` must match the section's DOM id on the home page. */
 export const navLinks = [
   { id: 'clients', label: 'Clients' },
@@ -6,13 +8,13 @@ export const navLinks = [
   { id: 'process', label: 'Process' },
   { id: 'testimonials', label: 'Reviews' },
   { id: 'about', label: 'About' },
-];
+].filter((link) => link.id !== 'testimonials' || testimonials.length > 0);
 
 export const platforms = [
   'Instagram',
   'TikTok',
   'LinkedIn',
   'Facebook',
-  'Pinterest',
-  'YouTube Shorts',
+  'YouTube',
+  'Meta Ads',
 ];

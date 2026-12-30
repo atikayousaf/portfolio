@@ -1,5 +1,6 @@
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import Icon from '@/components/ui/Icon';
+import ProjectArtwork from '@/features/portfolio/ProjectArtwork';
 import { profile } from '@/data/profile';
 import { projects } from '@/data/projects';
 import styles from './PhoneShowcase.module.css';
@@ -9,7 +10,6 @@ const feed = projects.slice(0, 4);
 const chips = [
   { icon: 'chart', text: '211K+ campaign views', className: 'chipOne' },
   { icon: 'heart', text: '700+ followers in 24h', className: 'chipTwo' },
-  { icon: 'chat', text: '10K LinkedIn followers', className: 'chipThree' },
 ];
 
 /** Tilting phone with an auto-scrolling feed built from the portfolio data. */
@@ -58,19 +58,17 @@ export default function PhoneShowcase() {
             <div className={styles.feed}>
               {[...feed, ...feed].map((post, index) => (
                 <article key={`${post.slug}-${index}`} className={styles.post}>
-                  <div
-                    className={styles.art}
-                    style={{ '--bg': post.theme.bg, '--fg': post.theme.fg, '--accent': post.theme.accent }}
-                  >
-                    <small>{post.brand}</small>
-                    <p>{post.headline}</p>
-                  </div>
+                  <ProjectArtwork project={post} />
                   <div className={styles.postActions}>
                     <Icon name="heart" size={18} />
                     <Icon name="chat" size={18} />
                     <Icon name="send" size={18} />
                     <Icon name="bookmark" size={18} className={styles.save} />
                   </div>
+                  <p className={styles.caption}>
+                    <b>{post.brand}</b> {post.title}
+                    <small>{post.highlight}</small>
+                  </p>
                 </article>
               ))}
             </div>

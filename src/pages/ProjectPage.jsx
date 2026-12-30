@@ -2,7 +2,6 @@ import { Link, useParams } from 'react-router-dom';
 import Button from '@/components/ui/Button';
 import Icon from '@/components/ui/Icon';
 import Reveal from '@/components/ui/Reveal';
-import ContentMix from '@/features/portfolio/ContentMix';
 import ProjectArtwork, { themeVars } from '@/features/portfolio/ProjectArtwork';
 import { getProject, projects } from '@/data/projects';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
@@ -14,9 +13,9 @@ function CaseStudy({ project }) {
   const next = projects[(projects.indexOf(project) + 1) % projects.length];
 
   const facts = [
+    ['Role', project.role],
     ['Industry', project.industry],
-    ['Focus', project.category],
-    ['Platforms', project.platforms.join(', ')],
+    [project.platforms ? 'Platforms' : 'Focus', project.platforms?.join(', ') ?? project.category],
     ['Timeline', project.timeline],
   ];
 
@@ -30,9 +29,16 @@ function CaseStudy({ project }) {
         <Reveal className={styles.header}>
           <p className={styles.eyebrow}>
             {project.brand}
-            {project.isConcept && ' · Concept project'}
           </p>
           <h1>{project.title}</h1>
+          <p className={styles.summary}>{project.summary}</p>
+          {project.url && (
+            <div className={styles.visit}>
+              <Button href={project.url} variant="ghost">
+                {project.linkLabel ?? 'Visit website'}
+              </Button>
+            </div>
+          )}
         </Reveal>
 
         <Reveal delay={0.1} className={styles.cover}>
@@ -48,6 +54,13 @@ function CaseStudy({ project }) {
           ))}
         </dl>
 
+        {project.about && (
+          <Reveal as="section" className={styles.block}>
+            <h2>The client</h2>
+            <p className={styles.lead}>{project.about}</p>
+          </Reveal>
+        )}
+
         {project.challenge && (
           <Reveal as="section" className={styles.block}>
             <h2>The challenge</h2>
@@ -56,7 +69,7 @@ function CaseStudy({ project }) {
         )}
 
         <Reveal as="section" className={styles.block}>
-          <h2>{project.isConcept ? 'The strategy' : 'The work'}</h2>
+          <h2>The work</h2>
           <ol className={styles.strategy}>
             {project.strategy.map((step) => (
               <li key={step}>{step}</li>
@@ -64,52 +77,78 @@ function CaseStudy({ project }) {
           </ol>
         </Reveal>
 
-        {project.pillars && (
+        {project.features && (
           <Reveal as="section" className={styles.block}>
-            <h2>Content mix</h2>
-            <ContentMix pillars={project.pillars} />
-          </Reveal>
-        )}
-
-        {project.isConcept && (
-          <Reveal as="section" className={styles.block}>
-            <h2>Sample posts</h2>
-            <ul className={styles.posts}>
-              {project.posts.map((post) => (
-                <li key={post.hook}>
-                  <span>{post.format}</span>
-                  <p>{post.hook}</p>
-                </li>
+            <h2>{project.featuresTitle ?? 'On the site today'}</h2>
+            <ul className={styles.deliverables}>
+              {project.features.map((item) => (
+                <li key={item}>{item}</li>
               ))}
             </ul>
           </Reveal>
         )}
 
-        {project.goals && (
+        <Reveal as="section" className={styles.block}>
+          <h2>Deliverables</h2>
+          <ul className={styles.deliverables}>
+            {project.deliverables.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </Reveal>
+
+        {project.results && (
           <Reveal as="section" className={styles.block}>
-            <h2>{project.isConcept ? 'Success targets' : 'Results'}</h2>
+            <h2>Results</h2>
             <div>
-              <ul className={styles.goals}>
-                {project.goals.map((goal) => (
-                  <li key={goal.label}>
-                    <b>{goal.target}</b>
-                    <span>{goal.label}</span>
+              <ul className={styles.results}>
+                {project.results.map((result) => (
+                  <li key={result.label}>
+                    <b>{result.value}</b>
+                    <span>{result.label}</span>
                   </li>
                 ))}
               </ul>
-              <p className={styles.note}>
-                {project.isConcept
-                  ? 'These are planning targets for a concept brief, not measured results.'
-                  : project.note}
-              </p>
+              {project.note && <p className={styles.note}>{project.note}</p>}
             </div>
+          </Reveal>
+        )}
+
+        {project.takeaway && (
+          <Reveal as="section" className={styles.block}>
+            <h2>Takeaway</h2>
+            <p className={styles.lead}>{project.takeaway}</p>
+          </Reveal>
+        )}
+
+        {project.gallery && (
+          <Reveal as="section" className={`${styles.gallery} ${project.portraitGallery ? styles.portrait : ''}`}>
+            <h2>A closer look</h2>
+            <div>
+              {project.gallery.map((shot) => (
+                <figure key={shot.src}>
+                  <img
+                    src={shot.src}
+                    alt={shot.caption}
+                    width={project.portraitGallery ? 621 : 1440}
+                    height={project.portraitGallery ? 828 : 900}
+                    loading="lazy"
+                  />
+                  <figcaption>{shot.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+            <p className={styles.note}>
+              {project.galleryNote ??
+                'Screenshots taken in December 2026. The site may have changed since the work was delivered.'}
+            </p>
           </Reveal>
         )}
 
         <div className={styles.actions}>
           <Button to="/#contact">Plan something like this</Button>
           <Button to={`/work/${next.slug}`} variant="ghost">
-            Next: {next.brand}
+            Next project
           </Button>
         </div>
       </div>

@@ -1,6 +1,6 @@
 .section {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--night);
+  color: var(--on-night);
 }
 
 .timeline {
@@ -53,7 +53,7 @@
   height: 52px;
   border: 2px solid var(--glow);
   border-radius: 50%;
-  background: var(--ink);
+  background: var(--night);
   color: var(--glow);
   font-weight: 800;
 }

@@ -27,6 +27,7 @@
   font-family: var(--font-display);
   font-size: clamp(5rem, 12vw, 9rem);
   font-style: italic;
+  color: var(--night);
 }
 
 .portrait p {
@@ -36,7 +37,7 @@
   left: 18px;
   padding: 14px 20px;
   border-radius: var(--radius-sm);
-  background: rgb(249 247 255 / 92%);
+  background: var(--surface);
   font-size: 0.85rem;
 }
 
@@ -67,13 +68,13 @@
 .principles li {
   padding: 7px 16px;
   border-radius: 999px;
-  background: var(--glow);
+  background: var(--tint);
   font-size: 0.88rem;
   font-weight: 700;
 }
 
 .principles li:nth-child(even) {
-  background: var(--blush);
+  background: var(--tint-blush);
 }
 
 .journey {

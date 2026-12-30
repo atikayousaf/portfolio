@@ -1,4 +1,6 @@
 :root {
+  color-scheme: light;
+
   /* Lavender palette: deep plum ink, lavender accent, soft lilac and blush. */
   --paper: #f9f7ff;
   --paper-deep: #efeafc;
@@ -11,6 +13,21 @@
   --blush: #f3c6f1;
   --pulse: #ff7aa8;
   --line: rgb(35 25 66 / 14%);
+  --dot: rgb(35 25 66 / 25%);
+
+  /* Surfaces that change with the theme. */
+  --card: #fff;
+  --card-glass: rgb(255 255 255 / 60%);
+  --surface: rgb(249 247 255 / 82%);
+  --tint: #e0d4ff;
+  --tint-blush: #f3c6f1;
+  --wash-one: rgb(221 204 255 / 65%);
+  --wash-two: rgb(243 198 241 / 50%);
+  --wash-three: rgb(167 139 250 / 20%);
+
+  /* Panels that stay dark in both themes. */
+  --night: #231942;
+  --on-night: #f9f7ff;
 
   --font-display: 'Fraunces Variable', Georgia, serif;
   --font-body: 'Manrope Variable', system-ui, sans-serif;
@@ -24,4 +41,28 @@
   --gutter: clamp(20px, 5vw, 48px);
   --section-space: clamp(80px, 11vw, 140px);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --paper: #140f26;
+  --paper-deep: #1b1533;
+  --ink: #f1ecff;
+  --ink-soft: #b7aed6;
+  --accent-deep: #c1a8ff;
+  --line: rgb(241 236 255 / 16%);
+  --dot: rgb(241 236 255 / 30%);
+  --shadow: 0 24px 60px -28px rgb(0 0 0 / 75%);
+
+  --card: #221a40;
+  --card-glass: rgb(46 35 84 / 55%);
+  --surface: rgb(20 15 38 / 82%);
+  --tint: #3d2f70;
+  --tint-blush: #5a2f5c;
+  --wash-one: rgb(109 63 209 / 30%);
+  --wash-two: rgb(176 72 155 / 20%);
+  --wash-three: rgb(167 139 250 / 14%);
+
+  --night: #0b0718;
 }

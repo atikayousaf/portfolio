@@ -13,7 +13,6 @@ export default function ProjectCard({ project }) {
       <div className={styles.meta}>
         <p>
           {project.industry} · {project.category}
-          {project.isConcept && <span className={styles.concept}>Concept</span>}
         </p>
         <h3>{project.title}</h3>
         <span className={styles.more}>

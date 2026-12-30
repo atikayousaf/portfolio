@@ -2,6 +2,7 @@
 .main {
   min-height: 100svh;
   overflow-x: clip;
+  outline: none;
 }
 
 /* Sits under the navbar and progress bar. */
@@ -11,7 +12,7 @@
   z-index: 90;
   display: grid;
   place-items: center;
-  background: linear-gradient(150deg, var(--accent-deep), var(--ink));
+  background: linear-gradient(150deg, #6d3fd1, var(--night));
   color: var(--glow);
   pointer-events: none;
 }

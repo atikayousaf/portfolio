@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import SectionHeading from '@/components/ui/SectionHeading';
 import { projects } from '@/data/projects';
+import { strengths } from '@/data/strengths';
 import ProjectCard from './ProjectCard';
 import ProjectFilter from './ProjectFilter';
 import { useProjectFilter } from './useProjectFilter';
@@ -8,7 +9,6 @@ import styles from './Portfolio.module.css';
 
 export default function Portfolio() {
   const { categories, active, setActive, visible } = useProjectFilter(projects);
-  const hasConcepts = projects.some((project) => project.isConcept);
 
   return (
     <section id="work" className={`section ${styles.section}`}>
@@ -17,13 +17,21 @@ export default function Portfolio() {
           eyebrow="Portfolio"
           title={
             <>
-              Real work and ideas built to be <em>shared</em>
+              Work I’ve <em>delivered</em>
             </>
           }
         >
-          Open any project to see the story behind it.
-          {hasConcepts && ' Projects marked “Concept” are self-initiated work for fictional brands.'}
+          Brands I market today, plus campaigns, events and websites. Open any project to see the story behind it.
         </SectionHeading>
+
+        <div className={styles.strengths}>
+          <p id="strengths-title">My strengths</p>
+          <ul aria-labelledby="strengths-title">
+            {strengths.map((strength) => (
+              <li key={strength}>{strength}</li>
+            ))}
+          </ul>
+        </div>
 
         <ProjectFilter categories={categories} active={active} onChange={setActive} />
 

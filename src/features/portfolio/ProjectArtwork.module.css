@@ -1,7 +1,5 @@
 .artwork {
   position: relative;
-  display: grid;
-  place-items: center;
   aspect-ratio: 4 / 3;
   overflow: hidden;
   border-radius: var(--radius);
@@ -17,9 +15,9 @@
 }
 
 .sun {
-  top: -22%;
-  right: -12%;
-  width: 56%;
+  top: -24%;
+  right: -14%;
+  width: 42%;
   background: var(--accent);
 }
 
@@ -31,71 +29,16 @@
   opacity: 0.14;
 }
 
-.poster {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  width: 52%;
-  aspect-ratio: 4 / 5;
-  padding: 22px;
-  border: 1px solid rgb(127 127 127 / 30%);
-  border-radius: 20px;
-  background: var(--bg);
-  color: var(--fg);
-  box-shadow: 0 30px 60px -20px rgb(0 0 0 / 45%);
-  transform: rotate(-5deg);
-  transition: transform 0.7s var(--ease);
-  container-type: inline-size;
-}
-
-.poster small {
-  font-size: 0.68rem;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.poster p {
-  font-family: var(--font-display);
-  font-size: 15cqi;
-  font-weight: 650;
-  line-height: 1.02;
-}
-
-.poster div {
-  display: flex;
-  gap: 10px;
-}
-
-.tag {
+.drawing {
   position: absolute;
-  max-width: 62%;
-  overflow: hidden;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: #fff;
-  color: var(--ink);
-  box-shadow: var(--shadow);
-  font-size: 0.72rem;
-  font-weight: 700;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   transition: transform 0.7s var(--ease);
 }
 
-.tagTop {
-  top: 5%;
-  left: 5%;
-}
-
-.tagBottom {
-  right: 5%;
-  bottom: 10%;
-}
-
-:global(a):hover .poster {
-  transform: rotate(0) scale(1.05);
+:global(a):hover .drawing {
+  transform: scale(1.04);
 }
 
 :global(a):hover .sun {
@@ -106,10 +49,132 @@
   transform: translate(8%, -8%);
 }
 
-:global(a):hover .tagTop {
-  transform: translate(8px, -4px);
+/* Parts of the cover drawings. */
+.window {
+  position: absolute;
+  inset: 0;
+  width: 86%;
+  height: fit-content;
+  max-height: 90%;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 30px 60px -20px rgb(0 0 0 / 45%);
+  transition: transform 0.7s var(--ease);
 }
 
-:global(a):hover .tagBottom {
-  transform: translate(-8px, 4px);
+.bar {
+  display: flex;
+  gap: 6px;
+  padding: 9px 12px;
+  background: #ececef;
+}
+
+.bar i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #b8b8c0;
+}
+
+.window img {
+  width: 100%;
+  height: auto;
+}
+
+:global(a):hover .window {
+  transform: scale(1.04);
+}
+
+.posts {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.7s var(--ease);
+}
+
+.posts img {
+  width: 34%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 24px 44px -18px rgb(0 0 0 / 50%);
+}
+
+.posts img:first-child {
+  transform: translateX(10%) rotate(-6deg);
+}
+
+.posts img:nth-child(2) {
+  position: relative;
+  z-index: 1;
+  width: 40%;
+}
+
+.posts img:last-child {
+  transform: translateX(-10%) rotate(6deg);
+}
+
+:global(a):hover .posts {
+  transform: scale(1.04);
+}
+
+.title {
+  fill: var(--fg);
+  font-family: var(--font-display);
+  font-weight: 650;
+}
+
+.label {
+  fill: var(--fg);
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+/* The white shapes keep dark text in both themes. */
+.pillText {
+  fill: #231942;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.solid {
+  fill: var(--fg);
+}
+
+.accent {
+  fill: var(--accent);
+}
+
+.soft {
+  fill: var(--fg);
+  opacity: 0.22;
+}
+
+.line,
+.outline,
+.dashed {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.line {
+  stroke: var(--fg);
+  stroke-width: 6;
+}
+
+.outline {
+  stroke: var(--accent);
+  stroke-width: 10;
+}
+
+.dashed {
+  stroke: var(--fg);
+  stroke-width: 3;
+  stroke-dasharray: 2 14;
+  opacity: 0.6;
 }

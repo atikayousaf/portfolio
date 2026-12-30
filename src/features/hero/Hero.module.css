@@ -13,9 +13,9 @@
   inset: 0;
   z-index: -1;
   background:
-    radial-gradient(38% 45% at 82% 35%, rgb(221 204 255 / 65%), transparent 70%),
-    radial-gradient(30% 35% at 62% 82%, rgb(243 198 241 / 50%), transparent 70%),
-    radial-gradient(30% 35% at 5% 8%, rgb(167 139 250 / 20%), transparent 70%);
+    radial-gradient(38% 45% at 82% 35%, var(--wash-one), transparent 70%),
+    radial-gradient(30% 35% at 62% 82%, var(--wash-two), transparent 70%),
+    radial-gradient(30% 35% at 5% 8%, var(--wash-three), transparent 70%);
 }
 
 .cross {
@@ -40,12 +40,13 @@
   padding: 7px 16px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgb(255 255 255 / 55%);
+  background: var(--card-glass);
   font-size: 0.85rem;
   font-weight: 700;
 }
 
 .pulse {
+  flex: none;
   width: 9px;
   height: 9px;
   border-radius: 50%;

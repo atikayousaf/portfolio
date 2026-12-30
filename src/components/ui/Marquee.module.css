@@ -1,8 +1,8 @@
 .marquee {
   overflow: hidden;
   padding-block: 22px;
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--night);
+  color: var(--on-night);
   transform: rotate(-1.5deg) scale(1.02);
 }
 

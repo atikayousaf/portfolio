@@ -12,7 +12,8 @@
   aspect-ratio: 9 / 18.5;
   padding: 10px;
   border-radius: 48px;
-  background: var(--ink);
+  background: var(--night);
+  border: 1px solid var(--line);
   box-shadow: 0 50px 90px -40px rgb(35 25 66 / 60%);
 }
 
@@ -22,7 +23,7 @@
   height: 100%;
   overflow: hidden;
   border-radius: 39px;
-  background: #fff;
+  background: var(--card);
 }
 
 .appBar {
@@ -56,6 +57,7 @@
   font-family: var(--font-display);
   font-style: italic;
   font-size: 1.2rem;
+  color: var(--night);
 }
 
 .viewport {
@@ -64,53 +66,30 @@
 }
 
 .feed {
-  animation: scroll 24s linear infinite;
+  animation: scroll 36s linear infinite;
 }
 
 .post {
   padding: 12px 12px 4px;
 }
 
-.art {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  aspect-ratio: 1;
-  overflow: hidden;
-  padding: 18px;
-  border-radius: 18px;
-  background: var(--bg);
-  color: var(--fg);
+/* The project covers, at feed size. */
+.post > div:first-child {
+  border-radius: 14px;
 }
 
-.art::after {
-  content: '';
-  position: absolute;
-  top: -18%;
-  right: -18%;
-  width: 62%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--accent);
+.caption {
+  padding: 0 4px 12px;
+  font-size: 0.72rem;
+  line-height: 1.4;
 }
 
-.art small {
-  position: relative;
-  z-index: 1;
-  font-weight: 800;
-  font-size: 0.65rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.art p {
-  position: relative;
-  z-index: 1;
-  font-family: var(--font-display);
-  font-size: 1.75rem;
-  font-weight: 650;
-  line-height: 1.05;
+.caption small {
+  display: block;
+  margin-top: 4px;
+  color: var(--ink-soft);
+  font-size: 0.66rem;
+  font-weight: 700;
 }
 
 .postActions {
@@ -130,7 +109,7 @@
   gap: 10px;
   padding: 8px 16px 8px 8px;
   border-radius: 999px;
-  background: #fff;
+  background: var(--card);
   box-shadow: var(--shadow);
   font-size: 0.82rem;
   font-weight: 700;
@@ -144,10 +123,11 @@
   width: 30px;
   height: 30px;
   border-radius: 50%;
+  color: var(--night);
 }
 
 .chipOne {
-  top: 16%;
+  bottom: -2%;
   left: -4%;
 }
 
@@ -155,30 +135,27 @@
   background: var(--accent);
 }
 
+/* Sits in the empty corner of the app bar, so the feed stays readable. */
 .chipTwo {
-  top: 46%;
-  right: -4%;
-  animation-delay: -2s;
+  top: -4%;
+  right: -10%;
+  animation-delay: -3s;
 }
 
 .chipTwo span {
   background: var(--blush);
 }
 
-.chipThree {
-  bottom: 9%;
-  left: 0;
-  animation-delay: -4s;
-}
-
-.chipThree span {
-  background: var(--glow);
-}
-
 /* The feed holds two identical halves, so -50% loops seamlessly. */
 @keyframes scroll {
   to {
     transform: translateY(-50%);
+  }
+}
+
+@media (max-width: 480px) {
+  .chipTwo {
+    right: -2%;
   }
 }
 

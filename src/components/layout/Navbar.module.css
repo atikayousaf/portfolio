@@ -9,7 +9,7 @@
 .sheet {
   max-width: var(--container);
   margin-inline: auto;
-  background: rgb(249 247 255 / 82%);
+  background: var(--surface);
   border: 1px solid var(--line);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -47,8 +47,15 @@
   transition: background-size 0.35s var(--ease);
 }
 
-.links a:hover {
+.links a:hover,
+.links a[aria-current] {
   background-size: 100% 2px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .toggle {
@@ -73,6 +80,10 @@
   padding-block: 12px;
   font-family: var(--font-display);
   font-size: 1.5rem;
+}
+
+.sheet a[aria-current] {
+  color: var(--accent-deep);
 }
 
 @media (max-width: 960px) {

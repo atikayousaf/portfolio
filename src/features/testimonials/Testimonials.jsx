@@ -32,7 +32,6 @@ export default function Testimonials() {
   if (!count) return null;
 
   const current = testimonials[index];
-  const hasSamples = testimonials.some((item) => item.isSample);
 
   return (
     <section id="testimonials" className={`section ${styles.section}`}>
@@ -45,9 +44,7 @@ export default function Testimonials() {
             </>
           }
         >
-          {hasSamples
-            ? 'Sample wording that shows the layout. Real client feedback will replace it.'
-            : 'What it is like to work together.'}
+          What it is like to work together.
         </SectionHeading>
 
         {/* Autoplay waits while the visitor is hovering or using the controls. */}
@@ -77,7 +74,6 @@ export default function Testimonials() {
                 <figcaption>
                   <b>{current.name}</b>
                   <span>{current.role}</span>
-                  {current.isSample && <em>Sample</em>}
                 </figcaption>
               </motion.figure>
             </AnimatePresence>

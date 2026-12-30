@@ -1,4 +1,4 @@
-# Atika Yousaf — Social Media Portfolio
+# Atika Yousaf — Marketing Portfolio
 
 An animated, responsive portfolio built with React, Vite, React Router and Framer Motion.
 
@@ -38,7 +38,7 @@ Components use CSS Modules (`*.module.css`) placed beside them. `@/` is an alias
 
 | What | File |
 | --- | --- |
-| Name, email, photo, location, bio, journey | `src/data/profile.js` |
+| Name, email, phone, photo, location, bio, journey | `src/data/profile.js` |
 | Headline campaign numbers | `src/data/stats.js` |
 | Services | `src/data/services.js` |
 | Portfolio projects | `src/data/projects.js` |
@@ -46,24 +46,21 @@ Components use CSS Modules (`*.module.css`) placed beside them. `@/` is an alias
 | Testimonials | `src/data/testimonials.js` |
 | Process steps | `src/data/process.js` |
 | Menu and platform ticker | `src/data/navigation.js` |
-| Colours, fonts, spacing | `src/styles/tokens.css` |
+| Colours (light and dark), fonts, spacing | `src/styles/tokens.css` |
 
 Page titles and meta descriptions also live in `index.html`.
 
 ## Before launch
 
-- [ ] Add `email` in `profile.js` (until then the form copies the message and opens LinkedIn).
+- [ ] Send a test enquiry and call the number to check the contact details in `profile.js`.
 - [ ] Confirm Atika is happy with the portrait (`public/atika.jpg` and `public/atika-avatar.jpg`).
 - [ ] Get each client's permission to be featured and have them check their wording in `clients.js`.
-- [ ] Replace the sample testimonials with approved real quotes, or empty the list to hide the section.
-- [ ] Confirm the healthcare service and its deliverables are something the client offers.
-- [ ] Have the client approve all wording. Services and process timings are drafts.
+- [ ] Add real, approved quotes to `testimonials.js` to show the Reviews section.
+- [ ] Have the client approve all wording, services, platforms and process timings.
 - [ ] Confirm the campaign figures and that Preesoft is happy for this work to be shown.
-- [ ] Check the numbers quoted in the hero chips (`src/features/hero/PhoneShowcase.jsx`).
-- [ ] Add the degree name to the journey entry (it is hidden on the public profile).
+- [ ] Once the domain is known, add `og:url` and a full-URL `og:image` in `index.html`.
 
-Facts about Atika come from the public view of their LinkedIn profile, read in November 2026.
-Projects marked "Concept" use invented brands, and their figures are targets, not results.
+Facts about Atika come from their résumé and the public view of their LinkedIn profile.
 
 ## Deploy
 

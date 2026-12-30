@@ -1,0 +1,14 @@
+.button {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  transition: background-color 0.25s;
+}
+
+.button:hover {
+  background: var(--tint);
+}

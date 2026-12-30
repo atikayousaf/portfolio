@@ -1,6 +1,7 @@
 import { useLocation, useOutlet } from 'react-router-dom';
 import { AnimatePresence, motion, useScroll } from 'framer-motion';
 import Navbar from './Navbar';
+import BackToTop from './BackToTop';
 import CursorFollower from './CursorFollower';
 import Footer from './Footer';
 import PageTransition from './PageTransition';
@@ -19,7 +20,7 @@ export default function Layout() {
       <motion.div className={styles.progress} style={{ scaleX: scrollYProgress }} aria-hidden="true" />
       <CursorFollower />
       <Navbar />
-      <main id="main" className={styles.main}>
+      <main id="main" tabIndex={-1} className={styles.main}>
         <AnimatePresence mode="wait">
           <PageTransition key={location.pathname} location={location}>
             {outlet}
@@ -27,6 +28,7 @@ export default function Layout() {
         </AnimatePresence>
       </main>
       <Footer />
+      <BackToTop />
     </>
   );
 }

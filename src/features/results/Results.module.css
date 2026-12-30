@@ -3,6 +3,11 @@
   color: var(--night);
 }
 
+:global(:root[data-theme='dark']) .section {
+  background: var(--tint);
+  color: var(--on-night);
+}
+
 .header {
   display: flex;
   flex-wrap: wrap;

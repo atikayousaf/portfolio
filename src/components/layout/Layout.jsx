@@ -5,6 +5,7 @@ import BackToTop from './BackToTop';
 import CursorFollower from './CursorFollower';
 import Footer from './Footer';
 import PageTransition from './PageTransition';
+import ChatBot from '@/features/chat/ChatBot';
 import styles from './Layout.module.css';
 
 export default function Layout() {
@@ -29,6 +30,7 @@ export default function Layout() {
       </main>
       <Footer />
       <BackToTop />
+      <ChatBot />
     </>
   );
 }

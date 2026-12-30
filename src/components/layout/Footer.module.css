@@ -1,6 +1,6 @@
 .footer {
   overflow: hidden;
-  padding-block: 56px 32px;
+  padding-block: 56px 96px; /* room for the chat button */
   background: var(--night);
   color: var(--on-night);
 }
